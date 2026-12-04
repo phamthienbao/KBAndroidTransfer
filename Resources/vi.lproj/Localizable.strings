@@ -1,0 +1,2 @@
+/* Vietnamese is the default text in Strings.swift, so this table stays empty.
+   It exists so macOS knows the app speaks Vietnamese and picks it for Vietnamese users. */
