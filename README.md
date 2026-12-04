@@ -4,6 +4,10 @@ App chép file giữa Mac chip M (Apple Silicon) và điện thoại Android, ho
 
 *English summary at the bottom.*
 
+## Tải về
+
+Tải file `.dmg` mới nhất ở mục [Releases](https://github.com/phamthienbao/KBAndroidTransfer/releases), mở ra rồi kéo KBAndroidTransfer vào thư mục Applications. App đã được Apple notarize nên mở được ngay. Cần Mac chip M và macOS 14 trở lên.
+
 ## Vì sao có app này
 
 Mình xài Android File Transfer (AFT) của Google nhiều năm, quen với cái giao diện đơn giản của nó. Nhưng AFT đang tới ngày hết dùng được:
@@ -101,4 +105,4 @@ KBAndroidTransfer is a native Apple Silicon replacement for Google's Android Fil
 - Clear error messages, safe copies (ask on name clashes, clean up on cancel, free-space check), Finder icons, Liquid Glass on macOS 26+.
 - Vietnamese and English UI. macOS 14 or later.
 
-Build with `./scripts/make-app.sh` (needs Xcode and `pkg-config`). MIT licensed; the bundled libmtp and libusb are LGPL 2.1+.
+Download the notarized DMG from [Releases](https://github.com/phamthienbao/KBAndroidTransfer/releases) (Apple Silicon, macOS 14+). Build with `./scripts/make-app.sh` (needs Xcode and `pkg-config`). MIT licensed; the bundled libmtp and libusb are LGPL 2.1+.

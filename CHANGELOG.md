@@ -2,7 +2,10 @@
 
 Technical log for developers. Newest date first.
 
-## 2026-12-04
+## 1.0.0 (2026-12-04)
+
+First public release: DMG signed with Developer ID, notarized by Apple, on GitHub Releases. Bundle ID `com.baokb.kbtransfer`.
+
 
 ### Added
 - Android phone support, confirmed on a REDMI Note 15: it connects, browses, and copying Mac to Android works. `MTP/MTPSession.swift` flags a device as Android when its MTP vendor extensions list `android.com`; `MTP/Models.swift` carries that as `DeviceInfo.isAndroid` and `BrowserModel` exposes it.
