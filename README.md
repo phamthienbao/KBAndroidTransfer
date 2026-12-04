@@ -82,6 +82,10 @@ Kết quả là `build/KBAndroidTransfer-<phiên bản>.dmg`, đã ký, notarize
 - `scripts/check-strings.sh`: kiểm bản tiếng Anh có đủ mọi câu trong `Strings.swift`.
 - `scripts/make-icon.swift`: vẽ lại `Resources/AppIcon.icns`.
 
+## Giấy phép
+
+Mã của app theo giấy phép MIT, xem [LICENSE](LICENSE). Hai thư viện đi kèm có giấy phép riêng, ghi ở mục dưới.
+
 ## Thư viện dùng
 
 Phần MTP dùng [libmtp](https://github.com/libmtp/libmtp), phần USB dùng [libusb](https://libusb.info), cả hai theo giấy phép GNU LGPL 2.1 trở lên. App liên kết động với chúng trong `Contents/Frameworks`, kèm giấy phép ở `Contents/Resources/Licenses`. Muốn thay bằng bản khác thì thay file dylib rồi ký lại app. Phần cài APK là mã tự viết theo giao thức ADB công khai, không dùng mã của Android SDK.
@@ -97,4 +101,4 @@ KBAndroidTransfer is a native Apple Silicon replacement for Google's Android Fil
 - Clear error messages, safe copies (ask on name clashes, clean up on cancel, free-space check), Finder icons, Liquid Glass on macOS 26+.
 - Vietnamese and English UI. macOS 14 or later.
 
-Build with `./scripts/make-app.sh` (needs Xcode and `pkg-config`).
+Build with `./scripts/make-app.sh` (needs Xcode and `pkg-config`). MIT licensed; the bundled libmtp and libusb are LGPL 2.1+.
